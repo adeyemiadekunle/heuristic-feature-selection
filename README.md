@@ -1,4 +1,4 @@
-# Heuristic Feature Selection Framework
+# Automated and Adaptive Feature Selection for Enhancing Machine Learning Performance on Large and Diverse Datasets
 
 A rule-based framework that automatically selects a feature selection strategy based on dataset meta-characteristics.
 
@@ -89,9 +89,9 @@ This work proposes:
 If you use this work:
 
 ```
-@thesis{yourname2025,
-  title={Heuristic-Based Feature Selection for Machine Learning},
-  author={Your Name},
+@thesis{Adeyemi Adekunle,
+  title={Automated and Adaptive Feature Selection for Enhancing Machine Learning Performance on Large and Diverse Datasets},
+  author={Adeyemi Adekunle},
   year={2025}
 }
 ```
